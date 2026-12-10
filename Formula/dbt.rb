@@ -1,28 +1,28 @@
 class Dbt < Formula
   desc "Build analytics the way engineers build applications"
   homepage "https://getdbt.com"
-  version "2.0.18"
+  version "2.0.19"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://public.cdn.getdbt.com/fs/cli/fs-v2.0.18-aarch64-apple-darwin.tar.gz"
-      sha256 "cf5e091eb97e2fabaa457de2083ee56ca11a80376166bc6e19995e82cfd86a99"
+      url "https://public.cdn.getdbt.com/fs/cli/fs-v2.0.19-aarch64-apple-darwin.tar.gz"
+      sha256 "74c9b18f4757fc7ade45400545160a83ad458259800a5966902224232eda6700"
     end
     on_intel do
-      url "https://public.cdn.getdbt.com/fs/cli/fs-v2.0.18-x86_64-apple-darwin.tar.gz"
-      sha256 "27108307d3f44c592690c381f1cdee722acb155a30c0243139cb83b122a81b2e"
+      url "https://public.cdn.getdbt.com/fs/cli/fs-v2.0.19-x86_64-apple-darwin.tar.gz"
+      sha256 "03a181ff1bc94910778ecc2a8a81c6e38311e7d13efa530a45300569b289debb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://public.cdn.getdbt.com/fs/cli/fs-v2.0.18-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "063ee9e8b49a555856836840f2abf913732d7b1ed8e0d71d8998c4758c0785fd"
+      url "https://public.cdn.getdbt.com/fs/cli/fs-v2.0.19-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e41447c8ed59c1875afd4dee9adde023ddca6d1a6eae014927d21c70924a6a6d"
     end
     on_intel do
-      url "https://public.cdn.getdbt.com/fs/cli/fs-v2.0.18-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "522d2b475d8ab2b5a23fed25bfd529c66a1b601f7db2e605def82f4827d81633"
+      url "https://public.cdn.getdbt.com/fs/cli/fs-v2.0.19-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a4b5ef2f4c474054b5bf99ae4541aedbd13c3b261061777c82b66c8237e84e9c"
     end
   end
 
